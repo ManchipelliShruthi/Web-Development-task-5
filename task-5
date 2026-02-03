@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Task 5 – Final Project</title>
+
+<!-- ================= CSS ================= -->
+<style>
+:root{
+  --primary:#0f766e;
+  --bg:#f5f7fb;
+  --dark:#1f2937;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+  background:var(--bg);
+  color:var(--dark);
+}
+
+/* Header */
+header{
+  background:var(--primary);
+  color:#fff;
+  padding:15px 20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+header h1{
+  font-size:20px;
+}
+
+nav a{
+  color:#fff;
+  margin-left:15px;
+  text-decoration:none;
+  font-size:14px;
+}
+
+/* Hero */
+.hero{
+  padding:60px 20px;
+  text-align:center;
+}
+
+.hero h2{
+  font-size:32px;
+  margin-bottom:10px;
+}
+
+.hero p{
+  font-size:16px;
+  opacity:0.8;
+}
+
+/* Cards */
+.container{
+  max-width:1100px;
+  margin:auto;
+  padding:20px;
+}
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:#fff;
+  padding:20px;
+  border-radius:10px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+  transition:transform 0.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+}
+
+.card h3{
+  margin-bottom:10px;
+  color:var(--primary);
+}
+
+/* Image */
+.card img{
+  width:100%;
+  border-radius:8px;
+  margin-bottom:10px;
+}
+
+/* Button */
+button{
+  padding:10px 15px;
+  background:var(--primary);
+  border:none;
+  color:#fff;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+button:hover{
+  opacity:0.9;
+}
+
+/* Footer */
+footer{
+  background:#111827;
+  color:#fff;
+  text-align:center;
+  padding:15px;
+  margin-top:40px;
+  font-size:14px;
+}
+
+/* Responsive */
+@media(max-width:600px){
+  header h1{
+    font-size:16px;
+  }
+  .hero h2{
+    font-size:24px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+  <h1>Final Web App</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Features</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <h2>Task-5 Final Project</h2>
+  <p>Optimized, Responsive & Cross-Browser Web Application</p>
+</section>
+
+<!-- ================= CONTENT ================= -->
+<section class="container">
+  <div class="cards">
+
+    <div class="card">
+      <img src="https://picsum.photos/400/250?1" loading="lazy" alt="Feature">
+      <h3>Full Web App</h3>
+      <p>Complete capstone project using HTML, CSS and JavaScript.</p>
+      <button onclick="showMessage('Full Web App')">View</button>
+    </div>
+
+    <div class="card">
+      <img src="https://picsum.photos/400/250?2" loading="lazy" alt="Performance">
+      <h3>Optimized Performance</h3>
+      <p>Lazy loading, minimal CSS & JS for fast load speed.</p>
+      <button onclick="showMessage('Optimized Performance')">View</button>
+    </div>
+
+    <div class="card">
+      <img src="https://picsum.photos/400/250?3" loading="lazy" alt="Responsive">
+      <h3>Responsive Design</h3>
+      <p>Works perfectly on mobile, tablet and desktop.</p>
+      <button onclick="showMessage('Responsive Design')">View</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  © 2026 ApexPlanet | Task-5 Final Project
+</footer>
+
+<!-- ================= JAVASCRIPT ================= -->
+<script>
+// Minimal & optimized JS
+function showMessage(feature){
+  alert("You clicked: " + feature);
+}
+
+// Performance: defer heavy tasks
+window.addEventListener("load",()=>{
+  console.log("App Loaded Successfully");
+});
+</script>
+
+</body>
+</html>
